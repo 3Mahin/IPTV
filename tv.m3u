@@ -6,19 +6,16 @@
 http://103.165.93.31:8095/btv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="somoy_tv" tvg-name="Somoy TV" tvg-logo="https://i.imgur.com/i54AQic.png" group-title="Bangladeshi",Somoy TV
-http://103.165.93.31:8095/somoyTv/tracks-v1a1/mono.m3u8
+https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 
 #EXTINF:-1 tvg-id="ekattor_tv" tvg-name="Ekattor TV" tvg-logo="https://i.imgur.com/zoLwwUK.png" group-title="Bangladeshi",Ekattor TV
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
 
 #EXTINF:-1 tvg-id="channel24" tvg-name="Channel 24 HD" tvg-logo="https://i.imgur.com/4JLkaF7.png" group-title="Bangladeshi",Channel 24 HD
-https://akash-by-hady.srhady.workers.dev/live/94.m3u8
+https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/live/channel_24_720/chunks.m3u8
 
 #EXTINF:-1 tvg-id="independenttv" tvg-name="Independent TV" tvg-logo="https://i.imgur.com/POXFhGN.png" group-title="Bangladeshi",Independent TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/independent_tv/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/live/independent_tv_abr/live/independent_tv_720/chunks.m3u8
 
 #EXTINF:-1 tvg-id="jamuna_tv" tvg-name="Jamuna TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/10/jamuna-150x150.jpg" group-title="Bangladeshi",Jamuna
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
@@ -39,7 +36,7 @@ https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
 https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
 #EXTINF:-1 tvg-id="deepto_tv" tvg-name="Deepto TV" tvg-logo="https://i.imgur.com/F62GUqS.png" group-title="Bangladeshi",Deepto TV
-https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
+https://byphdgllyk.gpcdn.net/hls/DeeptoTV/0_1/index.m3u8?sessId=1551305
 
 #EXTINF:-1 tvg-id="maasranga" tvg-name="Maasranga Tv" tvg-logo="https://i.imgur.com/uVZJMed.png" group-title="Bangladeshi",Maasranga Tv
 https://mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
@@ -48,7 +45,7 @@ https://mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
 https://playztv-apps.pages.dev/my-tv/index.m3u8
 
 #EXTINF:-1 tvg-id="rtv" tvg-name="RTV (720p)" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="Bangladeshi",RTV (720p)
-http://tvsen5.aynascope.net/RtvHD/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="sa_tv" tvg-name="SA TV" tvg-logo="https://i.imgur.com/tL9kxxB.png" group-title="Bangladeshi",SA TV
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
@@ -69,70 +66,35 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 
 #EXTINF:-1 tvg-id="bijoytv" tvg-name="Bijoy TV" tvg-logo="https://i.imgur.com/Faetm0C.png" group-title="Bangladeshi",Bijoy TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/bijoytv/playlist.m3u8
+https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
 
 #EXTINF:-1 tvg-id="ekhontv" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" group-title="Bangladeshi",Ekhon TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/ekhon_tv/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/live/ekhon_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="nexustv" tvg-name="Nexus TV" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="Bangladeshi",Nexus TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/nexus_tv/playlist.m3u8
+https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="deshtv" tvg-name="Desh TV" tvg-logo="https://i.imgur.com/ItrZok1.png" group-title="Bangladeshi",Desh TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/desh_tv/playlist.m3u8
+https://stream.ottplus.live/live/desh_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="asiantv" tvg-name="Asian TV" tvg-logo="https://i.imgur.com/k2adSjA.png" group-title="Bangladeshi",Asian TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/asian_tv/playlist.m3u8
+https://stream.ottplus.live/live/asian_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="anandatv" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bangladeshi",Ananda TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/anandatv/playlist.m3u8
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="mohonatv" tvg-name="Mohona TV" tvg-logo="https://i.imgur.com/E6doEWH.png" group-title="Bangladeshi",Mohona TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/mohona_tv/playlist.m3u8
+https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="banglatv" tvg-name="Bangla TV" tvg-logo="https://i.imgur.com/DLGjTfI.png" group-title="Bangladeshi",Bangla TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/bangla_tv/playlist.m3u8
+https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rajdhanitv" tvg-name="Rajdhani TV" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="Bangladeshi",Rajdhani TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/rajdhani_tv/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/live/rajdhani_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="globaltv" tvg-name="Global TV" tvg-logo="https://i.imgur.com/oe0pq1R.png" group-title="Bangladeshi",Global TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/globaltv/playlist.m3u8
+https://stream.ottplus.live/live/global_tv_abr/index.m3u8
 
-#EXTINF:-1 tvg-id="moviebangla" tvg-name="Movie Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg" group-title="Bangladeshi",Movie Bangla
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/movie_bangla/playlist.m3u8
 
 
 # ==================== INDIAN BANGLA ====================
@@ -182,89 +144,6 @@ https://tv6.vukerayogoge80.workers.dev/cdn/live/sonyaath/playlist.m3u8
 #EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/master2.m3u8
 
-#EXTINF:-1 tvg-id="sonyent" tvg-name="Sony Entertainment Television HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Hindi Entertainment",Sony Entertainment Television HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sonyentertainmnt_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonysab" tvg-name="Sony SAB HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-hd-in.png" group-title="Hindi Entertainment",Sony SAB HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sonysab_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="andtv" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" group-title="Hindi Entertainment",&TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/and_tv_hd/playlist.m3u8
-
-
-# ==================== HINDI MOVIES ====================
-
-#EXTINF:-1 tvg-id="sonymax" tvg-name="Sony Max HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-hd-in.png" group-title="Hindi Movies",Sony Max HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sony_max_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonymax2" tvg-name="Sony Max 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-2-in.png" group-title="Hindi Movies",Sony Max 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/sonymax_2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="andpictures" tvg-name="&pictures HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png" group-title="Hindi Movies",&pictures HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/andpicture_hd/playlist.m3u8
-
-
-# ==================== ENGLISH MOVIES ====================
-
-#EXTINF:-1 tvg-id="sonypix" tvg-name="Sony Pix HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pix-hd-in.png" group-title="English Movies",Sony Pix HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sonypix_hd/playlist.m3u8
-
-
-# ==================== SPORTS ====================
-
-#EXTINF:-1 tvg-id="t_sports" tvg-name="T Sports (1080p)" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Sports",T Sports (1080p)
-https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-
-#EXTINF:-1 tvg-id="sonysports1" tvg-name="Sony Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-1-hd-in.png" group-title="Sports",Sony Sports 1 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sony_sports_1_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonysports2" tvg-name="Sony Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-2-hd-in.png" group-title="Sports",Sony Sports 2 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sony_sports_2_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonysports5" tvg-name="Sony Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-5-hd-in.png" group-title="Sports",Sony Sports 5 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/sony_sports_5_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="eurosports" tvg-name="Euro Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/eurosport-in.png" group-title="Sports",Euro Sports HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/euro_sports_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="tencricket" tvg-name="Ten Cricket" tvg-logo="https://i.imgur.com/K5XIFuW.png" group-title="Sports",Ten Cricket
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/ten_cricket/playlist.m3u8
 
 
 # ==================== INFOTAINMENT & DOCUMENTARY ====================
@@ -287,29 +166,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/
 #EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
 
-#EXTINF:-1 tvg-id="discovery" tvg-name="Discovery Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Infotainment",Discovery Channel HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/discovery_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="discoveryinvestigation" tvg-name="Discovery Investigation HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/investigation-discovery-int.png" group-title="Infotainment",Discovery Investigation HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/discovary_investigation_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonybbcearth" tvg-name="Sony BBC Earth HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Infotainment",Sony BBC Earth HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sonybbc_earth_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="tlchd" tvg-name="TLC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png" group-title="Infotainment",TLC HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/tlc_hd/playlist.m3u8
 
 
 # ==================== KIDS ====================
@@ -320,29 +176,6 @@ https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://i.imgur.com/9gImDY5.png" group-title="Kids",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="cartoonnetwork" tvg-name="Cartoon Network HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cartoon-network-hd-int.png" group-title="Kids",Cartoon Network HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/cartoon_network_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="pogo" tvg-name="Pogo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/pogo-in.png" group-title="Kids",Pogo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/pogo_sd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="sonyyay" tvg-name="Sony Yay" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-yay-in.png" group-title="Kids",Sony Yay
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/sonyyay/playlist.m3u8
-
-#EXTINF:-1 tvg-id="discoverykids" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids",Discovery Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/discovery_kids/playlist.m3u8
 
 
 # ==================== MUSIC ====================
@@ -350,11 +183,6 @@ https://tv6.vukerayogoge80.workers.dev/cdn/live/discovery_kids/playlist.m3u8
 #EXTINF:-1 tvg-id="8xm" tvg-name="MU | 8XM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9xm-in.png" group-title="Music",MU | 8XM
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 
-#EXTINF:-1 tvg-id="b4umusic" tvg-name="B4U Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-music-in.png" group-title="Music",B4U Music
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv5.genatuz070.workers.dev/cdn/live/b4u_music/playlist.m3u8
 
 
 # ==================== ISLAMIC / RELIGIOUS ====================
@@ -366,10 +194,7 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="islamictv" tvg-name="Islamic TV" tvg-logo="https://i.imgur.com/1ztVXUi.png" group-title="Religious",Islamic TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://tv.akash-go.workers.dev/
-#EXTVLCOPT:http-origin=https://tv.akash-go.workers.dev
-https://tv6.vukerayogoge80.workers.dev/cdn/live/islamic_tv/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/live/islamic_tv/index.m3u8
 
 
 # ==================== INTERNATIONAL NEWS ====================
@@ -389,14 +214,3 @@ https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u
 #EXTINF:-1 tvg-id="rt_news" tvg-name="RT News (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="International News",RT News (EN)
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 
-#EXTINF:-1 tvg-id="rt_doc" tvg-name="RTNEWS GLOBAL" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="International News",RTNEWS GLOBAL
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8?v=1
-
-#EXTINF:-1 tvg-id="leadstory" tvg-name="Breaking News" tvg-logo="https://i.imgur.com/vSz2WEp.png" group-title="International News",Breaking News
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg02703-leadstory-leadstory-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="cna" tvg-name="CNA News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cna-channel-news-asia-in.png" group-title="International News",CNA News
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-
-#EXTINF:-1 tvg-id="newsmax2" tvg-name="News Max 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/newsmax2-us.png" group-title="International News",News Max 2
-https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
