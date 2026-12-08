@@ -1,8 +1,8 @@
-"""Refresh Toffee stream tokens for selected channels in tv.m3u.
+"""Refresh Toffee stream tokens in tv.m3u.
 
-Pulls the latest links from srhady/toffee-bd and swaps in the fresh URL
-only for the channels listed in CHANNELS. Everything else in tv.m3u is
-left exactly as it is.
+Pulls the latest links from srhady/toffee-bd and, for every Toffee link
+already in tv.m3u, swaps in the fresh URL for the same stream. Links
+from other providers are left exactly as they are.
 """
 import re
 import sys
@@ -11,18 +11,7 @@ import urllib.request
 UPSTREAM = "https://raw.githubusercontent.com/srhady/toffee-bd/main/toffee_playlist.m3u"
 PLAYLIST = "tv.m3u"
 
-# tvg-id in tv.m3u  ->  Toffee stream name (/cdn/live/<name>/playlist.m3u8)
-CHANNELS = {
-    "somoy_tv": "somoy_tv",
-    "ekattor_tv": "ekattor_tv",
-    "independenttv": "independent_tv",
-    "jamuna_tv": "jamuna_tv",
-    "ntv": "n_tv",
-    "channel_i": "channel_i",
-}
-
 STREAM_RE = re.compile(r"toffeelive\.com/cdn/live/([^/]+)/playlist\.m3u8")
-TVG_ID_RE = re.compile(r'tvg-id="([^"]*)"')
 
 
 def expires(url):
@@ -56,26 +45,25 @@ def main():
     with open(PLAYLIST, encoding="utf-8", newline="") as f:
         lines = f.read().splitlines(keepends=True)
 
-    changed, pending = 0, None
+    changed, missing = 0, []
     for i, line in enumerate(lines):
         s = line.strip()
-        if s.startswith("#EXTINF"):
-            m = TVG_ID_RE.search(s)
-            pending = CHANNELS.get(m.group(1)) if m else None
-        elif s.startswith("http") and pending:
-            new = fresh.get(pending)
-            if new and new != s and expires(new) > expires(s):
-                ending = line[len(line.rstrip("\r\n")):]
-                lines[i] = new + ending
-                changed += 1
-                print(f"Updated {pending}")
-            elif not new:
-                print(f"Not found upstream: {pending}")
-            pending = None
+        m = STREAM_RE.search(s)
+        if not (s.startswith("http") and m):
+            continue
+        new = fresh.get(m.group(1))
+        if not new:
+            missing.append(m.group(1))
+        elif new != s and expires(new) > expires(s):
+            ending = line[len(line.rstrip("\r\n")):]
+            lines[i] = new + ending
+            changed += 1
 
     if changed:
         with open(PLAYLIST, "w", encoding="utf-8", newline="") as f:
             f.write("".join(lines))
+    if missing:
+        print("Not found upstream:", ", ".join(missing))
     print(f"Done. {changed} link(s) updated.")
 
 
