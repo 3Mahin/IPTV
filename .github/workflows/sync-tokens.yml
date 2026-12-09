@@ -2,7 +2,7 @@ name: Sync Toffee tokens
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # upstream refreshes every 30 min; tokens last 1 hour
+    - cron: '2-59/10 * * * *'  # every 10 min, at :02/:32 right after upstream's :00/:30 refresh
   workflow_dispatch:
 
 permissions:
