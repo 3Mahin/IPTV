@@ -12,7 +12,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-ca
 https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1797186627~Starts=1797183027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=gbeIuL29oj0UDEJkSNTZfSo4YSigkhsR6K0sqxNFDaMJUST3N9LA-5G1dbuBvJig7vzC9pL5DQEGXAOfHeeYBw
 
 #EXTINF:-1 tvg-id="channel24" tvg-name="Channel 24 HD" tvg-logo="https://i.imgur.com/4JLkaF7.png" group-title="Bangladeshi",Channel 24 HD
-https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/live/channel_24_720/chunks.m3u8
+https://paid.ikf2zx.workers.dev/ch/20.m3u8
 
 #EXTINF:-1 tvg-id="independenttv" tvg-name="Independent TV" tvg-logo="https://i.imgur.com/POXFhGN.png" group-title="Bangladeshi",Independent TV
 https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1797186627~Starts=1797183027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=gbeIuL29oj0UDEJkSNTZfSo4YSigkhsR6K0sqxNFDaMJUST3N9LA-5G1dbuBvJig7vzC9pL5DQEGXAOfHeeYBw
@@ -21,13 +21,13 @@ https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?e
 https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1797186627~Starts=1797183027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=gbeIuL29oj0UDEJkSNTZfSo4YSigkhsR6K0sqxNFDaMJUST3N9LA-5G1dbuBvJig7vzC9pL5DQEGXAOfHeeYBw
 
 #EXTINF:-1 tvg-id="atn_bangla" tvg-name="ATN Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/atn-bangla1.jpg" group-title="Bangladeshi",ATN Bangla
-https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/21.m3u8
 
 #EXTINF:-1 tvg-id="ntv" tvg-name="NTV (720p)" tvg-logo="https://i.imgur.com/l75bDTx.png" group-title="Bangladeshi",NTV (720p)
 https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1797186627~Starts=1797183027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=gbeIuL29oj0UDEJkSNTZfSo4YSigkhsR6K0sqxNFDaMJUST3N9LA-5G1dbuBvJig7vzC9pL5DQEGXAOfHeeYBw
 
 #EXTINF:-1 tvg-id="banglavision" tvg-name="Banglavision" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="Bangladeshi",Banglavision
-https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/26.m3u8
 
 #EXTINF:-1 tvg-id="channel_i" tvg-name="Channel i" tvg-logo="https://i.imgur.com/X0JJlOX.png" group-title="Bangladeshi",Channel i
 https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1797186627~Starts=1797183027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=gbeIuL29oj0UDEJkSNTZfSo4YSigkhsR6K0sqxNFDaMJUST3N9LA-5G1dbuBvJig7vzC9pL5DQEGXAOfHeeYBw
@@ -36,19 +36,19 @@ https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-c
 https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
 #EXTINF:-1 tvg-id="deepto_tv" tvg-name="Deepto TV" tvg-logo="https://i.imgur.com/F62GUqS.png" group-title="Bangladeshi",Deepto TV
-https://byphdgllyk.gpcdn.net/hls/DeeptoTV/0_1/index.m3u8?sessId=1551305
+https://paid.ikf2zx.workers.dev/ch/92.m3u8
 
 #EXTINF:-1 tvg-id="maasranga" tvg-name="Maasranga Tv" tvg-logo="https://i.imgur.com/uVZJMed.png" group-title="Bangladeshi",Maasranga Tv
 https://mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="my_tv" tvg-name="My TV" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="Bangladeshi",My TV
-https://playztv-apps.pages.dev/my-tv/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/42.m3u8
 
 #EXTINF:-1 tvg-id="rtv" tvg-name="RTV (720p)" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="Bangladeshi",RTV (720p)
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="sa_tv" tvg-name="SA TV" tvg-logo="https://i.imgur.com/tL9kxxB.png" group-title="Bangladeshi",SA TV
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/558.m3u8
 
 #EXTINF:-1 tvg-id="deshi_tv" tvg-name="Deshi TV (720p)" tvg-logo="https://i.imgur.com/PzqzgMm.png" group-title="Bangladeshi",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
@@ -69,31 +69,31 @@ https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
 
 #EXTINF:-1 tvg-id="ekhontv" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" group-title="Bangladeshi",Ekhon TV
-https://drk6xq0vhn.gpcdn.net/live/ekhon_tv_abr/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/469.m3u8
 
 #EXTINF:-1 tvg-id="nexustv" tvg-name="Nexus TV" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="Bangladeshi",Nexus TV
 https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="deshtv" tvg-name="Desh TV" tvg-logo="https://i.imgur.com/ItrZok1.png" group-title="Bangladeshi",Desh TV
-https://stream.ottplus.live/live/desh_tv_abr/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/30.m3u8
 
 #EXTINF:-1 tvg-id="asiantv" tvg-name="Asian TV" tvg-logo="https://i.imgur.com/k2adSjA.png" group-title="Bangladeshi",Asian TV
-https://stream.ottplus.live/live/asian_tv_abr/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/36.m3u8
 
 #EXTINF:-1 tvg-id="anandatv" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bangladeshi",Ananda TV
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="mohonatv" tvg-name="Mohona TV" tvg-logo="https://i.imgur.com/E6doEWH.png" group-title="Bangladeshi",Mohona TV
-https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/41.m3u8
 
 #EXTINF:-1 tvg-id="banglatv" tvg-name="Bangla TV" tvg-logo="https://i.imgur.com/DLGjTfI.png" group-title="Bangladeshi",Bangla TV
 https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rajdhanitv" tvg-name="Rajdhani TV" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="Bangladeshi",Rajdhani TV
-https://drk6xq0vhn.gpcdn.net/live/rajdhani_tv/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/99.m3u8
 
 #EXTINF:-1 tvg-id="globaltv" tvg-name="Global TV" tvg-logo="https://i.imgur.com/oe0pq1R.png" group-title="Bangladeshi",Global TV
-https://stream.ottplus.live/live/global_tv_abr/index.m3u8
+https://paid.ikf2zx.workers.dev/ch/485.m3u8
 
 
 
@@ -121,7 +121,7 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
 
 #EXTINF:-1 tvg-id="aakash_aath" tvg-name="AAKASH AATH" tvg-logo="https://i.imgur.com/rAAgfJ4.png" group-title="Indian Bangla",AAKASH AATH
-https://cdn-4.pishow.tv/live/969/master.m3u8
+https://paid.ikf2zx.workers.dev/ch/102.m3u8
 
 #EXTINF:-1 tvg-id="zeebangla" tvg-name="Zee Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-in.png" group-title="Indian Bangla",Zee Bangla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
